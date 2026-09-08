@@ -1,0 +1,46 @@
+# Affidavit in Reply — configurable section order and rules
+document_type: Affidavit in Reply
+
+sections_in_order:
+  - forum_heading
+  - jurisdiction
+  - case_number
+  - cause_title
+  - affidavit_title
+  - deponent_clause
+  - numbered_paragraphs
+  - prayer
+  - jurat
+  - verification
+  - advocate_block
+
+rules:
+  prayer_lettered: true
+  body_numbered: true
+  one_paragraph_per_reply_point: true
+  verification_range_must_match_body: true
+  respondent_number_consistent: true
+  organisation_uses_officer_form: true
+
+verb_agreement:
+  "solemnly affirm": "Solemnly affirmed"
+  "swear and affirm": "Sworn"
+
+scoring:
+  weights:
+    entity_accuracy: 0.15
+    completeness: 0.15
+    structure: 0.15
+    consistency: 0.20
+    template_fidelity: 0.10
+    content_coverage: 0.10
+    hallucination: 0.15
+  severity:
+    critical: 15
+    major: 8
+    minor: 2
+
+critical_issue_areas:
+  - Hallucination
+  - Consistency
+  - Entity accuracy

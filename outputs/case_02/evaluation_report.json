@@ -1,0 +1,519 @@
+{
+  "overall_score": 100.0,
+  "weighted_score": 100.0,
+  "severity_score": 100.0,
+  "scores": {
+    "Entity accuracy": 100.0,
+    "Completeness": 100.0,
+    "Structure": 100.0,
+    "Consistency": 100.0,
+    "Template fidelity": 100.0,
+    "Content coverage": 100.0,
+    "Hallucination": 100.0
+  },
+  "checks": [
+    {
+      "id": "entity_court",
+      "dimension": "Entity accuracy",
+      "description": "Court matches case information",
+      "passed": true,
+      "severity": "major",
+      "expected": "IN THE HIGH COURT OF JUDICATURE AT BOMBAY",
+      "actual": "found",
+      "source": "case_information_raw.txt line 8"
+    },
+    {
+      "id": "entity_jurisdiction",
+      "dimension": "Entity accuracy",
+      "description": "Jurisdiction matches case information",
+      "passed": true,
+      "severity": "major",
+      "expected": "ORDINARY ORIGINAL CIVIL JURISDICTION",
+      "actual": "found",
+      "source": "case_information_raw.txt line 10"
+    },
+    {
+      "id": "entity_case_number",
+      "dimension": "Entity accuracy",
+      "description": "Case Number matches case information",
+      "passed": true,
+      "severity": "critical",
+      "expected": "2201",
+      "actual": "found",
+      "source": "case_information_raw.txt line 14"
+    },
+    {
+      "id": "entity_year",
+      "dimension": "Entity accuracy",
+      "description": "Year matches case information",
+      "passed": true,
+      "severity": "major",
+      "expected": "2026",
+      "actual": "found",
+      "source": "case_information_raw.txt line 16"
+    },
+    {
+      "id": "entity_petitioner",
+      "dimension": "Entity accuracy",
+      "description": "Petitioner matches case information",
+      "passed": true,
+      "severity": "critical",
+      "expected": "Greenfield Estates LLP",
+      "actual": "found",
+      "source": "case_information_raw.txt line 18"
+    },
+    {
+      "id": "entity_respondent_1",
+      "dimension": "Entity accuracy",
+      "description": "Respondent 1 matches case information",
+      "passed": true,
+      "severity": "major",
+      "expected": "State of Maharashtra",
+      "actual": "found",
+      "source": "case_information_raw.txt line 20"
+    },
+    {
+      "id": "entity_respondent_2",
+      "dimension": "Entity accuracy",
+      "description": "Respondent 2 matches case information",
+      "passed": true,
+      "severity": "critical",
+      "expected": "Maharashtra Housing and Area Development Authority",
+      "actual": "found",
+      "source": "case_information_raw.txt line 22"
+    },
+    {
+      "id": "entity_deponent_name",
+      "dimension": "Entity accuracy",
+      "description": "Deponent Name matches case information",
+      "passed": true,
+      "severity": "major",
+      "expected": "Sneha Kulkarni",
+      "actual": "found",
+      "source": "case_information_raw.txt line 28"
+    },
+    {
+      "id": "entity_deponent_designation",
+      "dimension": "Entity accuracy",
+      "description": "Deponent Designation matches case information",
+      "passed": true,
+      "severity": "major",
+      "expected": "Chief Legal Officer",
+      "actual": "found",
+      "source": "case_information_raw.txt line 30"
+    },
+    {
+      "id": "entity_place",
+      "dimension": "Entity accuracy",
+      "description": "Place matches case information",
+      "passed": true,
+      "severity": "major",
+      "expected": "Mumbai",
+      "actual": "found",
+      "source": "case_information_raw.txt line 65"
+    },
+    {
+      "id": "entity_advocate_firm",
+      "dimension": "Entity accuracy",
+      "description": "Advocate Firm matches case information",
+      "passed": true,
+      "severity": "major",
+      "expected": "Kulkarni & Partners",
+      "actual": "found",
+      "source": "case_information_raw.txt line 71"
+    },
+    {
+      "id": "entity_exhibit",
+      "dimension": "Entity accuracy",
+      "description": "Exhibit reference present",
+      "passed": true,
+      "severity": "major",
+      "expected": "EXHIBIT-\u2018A\u2019",
+      "actual": "found",
+      "source": "case_information_raw.txt reply points"
+    },
+    {
+      "id": "structure_forum_heading",
+      "dimension": "Structure",
+      "description": "Required section present: forum_heading",
+      "passed": true,
+      "severity": "major",
+      "expected": "present",
+      "actual": "present",
+      "source": "reference template schema"
+    },
+    {
+      "id": "structure_jurisdiction",
+      "dimension": "Structure",
+      "description": "Required section present: jurisdiction",
+      "passed": true,
+      "severity": "major",
+      "expected": "present",
+      "actual": "present",
+      "source": "reference template schema"
+    },
+    {
+      "id": "structure_case_number",
+      "dimension": "Structure",
+      "description": "Required section present: case_number",
+      "passed": true,
+      "severity": "major",
+      "expected": "present",
+      "actual": "present",
+      "source": "reference template schema"
+    },
+    {
+      "id": "structure_cause_title",
+      "dimension": "Structure",
+      "description": "Required section present: cause_title",
+      "passed": true,
+      "severity": "major",
+      "expected": "present",
+      "actual": "present",
+      "source": "reference template schema"
+    },
+    {
+      "id": "structure_affidavit_title",
+      "dimension": "Structure",
+      "description": "Required section present: affidavit_title",
+      "passed": true,
+      "severity": "critical",
+      "expected": "present",
+      "actual": "present",
+      "source": "reference template schema"
+    },
+    {
+      "id": "structure_deponent_clause",
+      "dimension": "Structure",
+      "description": "Required section present: deponent_clause",
+      "passed": true,
+      "severity": "major",
+      "expected": "present",
+      "actual": "present",
+      "source": "reference template schema"
+    },
+    {
+      "id": "structure_numbered_paragraphs",
+      "dimension": "Structure",
+      "description": "Required section present: numbered_paragraphs",
+      "passed": true,
+      "severity": "major",
+      "expected": "present",
+      "actual": "present",
+      "source": "reference template schema"
+    },
+    {
+      "id": "structure_prayer",
+      "dimension": "Structure",
+      "description": "Required section present: prayer",
+      "passed": true,
+      "severity": "critical",
+      "expected": "present",
+      "actual": "present",
+      "source": "reference template schema"
+    },
+    {
+      "id": "structure_jurat",
+      "dimension": "Structure",
+      "description": "Required section present: jurat",
+      "passed": true,
+      "severity": "major",
+      "expected": "present",
+      "actual": "present",
+      "source": "reference template schema"
+    },
+    {
+      "id": "structure_verification",
+      "dimension": "Structure",
+      "description": "Required section present: verification",
+      "passed": true,
+      "severity": "critical",
+      "expected": "present",
+      "actual": "present",
+      "source": "reference template schema"
+    },
+    {
+      "id": "structure_advocate_block",
+      "dimension": "Structure",
+      "description": "Required section present: advocate_block",
+      "passed": true,
+      "severity": "major",
+      "expected": "present",
+      "actual": "present",
+      "source": "reference template schema"
+    },
+    {
+      "id": "complete_prayer_a",
+      "dimension": "Completeness",
+      "description": "Prayer limb (a) present",
+      "passed": true,
+      "severity": "major",
+      "expected": "",
+      "actual": "",
+      "source": ""
+    },
+    {
+      "id": "complete_prayer_b",
+      "dimension": "Completeness",
+      "description": "Prayer limb (b) present",
+      "passed": true,
+      "severity": "minor",
+      "expected": "",
+      "actual": "",
+      "source": ""
+    },
+    {
+      "id": "complete_prayer_c",
+      "dimension": "Completeness",
+      "description": "Prayer limb (c) present",
+      "passed": true,
+      "severity": "minor",
+      "expected": "",
+      "actual": "",
+      "source": ""
+    },
+    {
+      "id": "complete_one_para_per_point",
+      "dimension": "Completeness",
+      "description": "One body paragraph per reply point",
+      "passed": true,
+      "severity": "critical",
+      "expected": "6",
+      "actual": "6",
+      "source": "reply_points schema"
+    },
+    {
+      "id": "complete_deponent_address",
+      "dimension": "Completeness",
+      "description": "Deponent address present",
+      "passed": true,
+      "severity": "minor",
+      "expected": "",
+      "actual": "",
+      "source": "case_information_raw.txt line 34"
+    },
+    {
+      "id": "consistent_respondent_title",
+      "dimension": "Consistency",
+      "description": "Respondent number in title matches case",
+      "passed": true,
+      "severity": "critical",
+      "expected": "2",
+      "actual": "2",
+      "source": "case_information_raw.txt line 24"
+    },
+    {
+      "id": "consistent_verification_range",
+      "dimension": "Consistency",
+      "description": "Verification paragraph range matches body count",
+      "passed": true,
+      "severity": "critical",
+      "expected": "1 to 6",
+      "actual": "1 to 6",
+      "source": "VERIFICATION block"
+    },
+    {
+      "id": "consistent_officer_form",
+      "dimension": "Consistency",
+      "description": "Organisation deponent uses officer form (not 'I am the Respondent')",
+      "passed": true,
+      "severity": "major",
+      "expected": "",
+      "actual": "",
+      "source": "format rule"
+    },
+    {
+      "id": "consistent_respondent_body",
+      "dimension": "Consistency",
+      "description": "No unexpected respondent numbers in body",
+      "passed": true,
+      "severity": "critical",
+      "expected": "only 1 and 2",
+      "actual": "ok",
+      "source": ""
+    },
+    {
+      "id": "fidelity_prayer_lettered",
+      "dimension": "Template fidelity",
+      "description": "Prayer uses lettered limbs (a)(b)(c)",
+      "passed": true,
+      "severity": "major",
+      "expected": "",
+      "actual": "",
+      "source": "reference template"
+    },
+    {
+      "id": "fidelity_versus",
+      "dimension": "Template fidelity",
+      "description": "VERSUS present in cause title",
+      "passed": true,
+      "severity": "major",
+      "expected": "",
+      "actual": "",
+      "source": ""
+    },
+    {
+      "id": "fidelity_deponent_label",
+      "dimension": "Template fidelity",
+      "description": "DEPONENT label present",
+      "passed": true,
+      "severity": "minor",
+      "expected": "",
+      "actual": "",
+      "source": ""
+    },
+    {
+      "id": "fidelity_verb_agreement",
+      "dimension": "Template fidelity",
+      "description": "Jurat verb agrees with deponent verb",
+      "passed": true,
+      "severity": "major",
+      "expected": "",
+      "actual": "",
+      "source": ""
+    },
+    {
+      "id": "fidelity_ref_prayer_style",
+      "dimension": "Template fidelity",
+      "description": "Matches reference prayer lettering style",
+      "passed": true,
+      "severity": "minor",
+      "expected": "",
+      "actual": "",
+      "source": "reference schema"
+    },
+    {
+      "id": "coverage_point_1",
+      "dimension": "Content coverage",
+      "description": "Reply point reflected in body: Filing of Affidavit in Reply",
+      "passed": true,
+      "severity": "major",
+      "expected": "perused, housing",
+      "actual": "matched",
+      "source": "case_information_raw.txt \u2192 paragraph 1"
+    },
+    {
+      "id": "coverage_point_2",
+      "dimension": "Content coverage",
+      "description": "Reply point reflected in body: General Denial",
+      "passed": true,
+      "severity": "major",
+      "expected": "denies",
+      "actual": "matched",
+      "source": "case_information_raw.txt \u2192 paragraph 2"
+    },
+    {
+      "id": "coverage_point_3",
+      "dimension": "Content coverage",
+      "description": "Reply point reflected in body: Preliminary Position",
+      "passed": true,
+      "severity": "major",
+      "expected": "misconceived, housing",
+      "actual": "matched",
+      "source": "case_information_raw.txt \u2192 paragraph 3"
+    },
+    {
+      "id": "coverage_point_4",
+      "dimension": "Content coverage",
+      "description": "Reply point reflected in body: Denial Regarding the Communication",
+      "passed": true,
+      "severity": "major",
+      "expected": "denies, without authority, communication, 2 august, 2026",
+      "actual": "matched",
+      "source": "case_information_raw.txt \u2192 paragraph 4"
+    },
+    {
+      "id": "coverage_point_5",
+      "dimension": "Content coverage",
+      "description": "Reply point reflected in body: Authority for the Communication",
+      "passed": true,
+      "severity": "major",
+      "expected": "housing, communication, 2 august, 2026",
+      "actual": "matched",
+      "source": "case_information_raw.txt \u2192 paragraph 5"
+    },
+    {
+      "id": "coverage_point_6",
+      "dimension": "Content coverage",
+      "description": "Reply point reflected in body: Document Relied Upon",
+      "passed": true,
+      "severity": "major",
+      "expected": "exhibit, communication, 2 august, 2026",
+      "actual": "matched",
+      "source": "case_information_raw.txt \u2192 paragraph 6"
+    },
+    {
+      "id": "hallucination_forbidden_3147",
+      "dimension": "Hallucination",
+      "description": "Sample-only / unsupported name absent: 3147",
+      "passed": true,
+      "severity": "critical",
+      "expected": "absent",
+      "actual": "absent",
+      "source": "reference sample vs allowed facts"
+    },
+    {
+      "id": "hallucination_forbidden_Arjun_Mehta",
+      "dimension": "Hallucination",
+      "description": "Sample-only / unsupported name absent: Arjun Mehta",
+      "passed": true,
+      "severity": "critical",
+      "expected": "absent",
+      "actual": "absent",
+      "source": "reference sample vs allowed facts"
+    },
+    {
+      "id": "hallucination_forbidden_CIVIL_APPELLATE_JURISDICTION",
+      "dimension": "Hallucination",
+      "description": "Sample-only / unsupported name absent: CIVIL APPELLATE JURISDICTION",
+      "passed": true,
+      "severity": "critical",
+      "expected": "absent",
+      "actual": "absent",
+      "source": "reference sample vs allowed facts"
+    },
+    {
+      "id": "hallucination_forbidden_Mehta_Kulkarni",
+      "dimension": "Hallucination",
+      "description": "Sample-only / unsupported name absent: Mehta & Kulkarni",
+      "passed": true,
+      "severity": "critical",
+      "expected": "absent",
+      "actual": "absent",
+      "source": "reference sample vs allowed facts"
+    },
+    {
+      "id": "hallucination_forbidden_Principal_Secretary",
+      "dimension": "Hallucination",
+      "description": "Sample-only / unsupported name absent: Principal Secretary",
+      "passed": true,
+      "severity": "critical",
+      "expected": "absent",
+      "actual": "absent",
+      "source": "reference sample vs allowed facts"
+    },
+    {
+      "id": "hallucination_forbidden_Rohan_Deshpande",
+      "dimension": "Hallucination",
+      "description": "Sample-only / unsupported name absent: Rohan Deshpande",
+      "passed": true,
+      "severity": "critical",
+      "expected": "absent",
+      "actual": "absent",
+      "source": "reference sample vs allowed facts"
+    }
+  ],
+  "checks_run": 49,
+  "checks_passed": 49,
+  "issues": [],
+  "body_paragraph_count": 6,
+  "expected_reply_points": 6,
+  "verification_range": {
+    "from": 1,
+    "to": 6
+  },
+  "validation_passed": true,
+  "critical_issues": 0,
+  "unsupported_facts": 0,
+  "scoring_method": "Each dimension = % of its checks passed. Overall blends weighted dimension scores (60%) with severity-penalty score from 100 (40%). Penalties: critical -15, major -8, minor -2. Validation FAILED if any critical issue remains or overall < 85."
+}

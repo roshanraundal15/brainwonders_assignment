@@ -1,0 +1,82 @@
+{
+  "document_type": "Affidavit in Reply",
+  "court": "IN THE HIGH COURT OF JUDICATURE AT BOMBAY",
+  "jurisdiction": "ORDINARY ORIGINAL CIVIL JURISDICTION",
+  "proceeding_type": "WRIT PETITION",
+  "case_number": "1847",
+  "year": "2026",
+  "petitioner": "Sunrise Housing Private Limited",
+  "respondent_1": "State of Maharashtra",
+  "respondent_2": "Mumbai Metropolitan Region Development Authority",
+  "filed_on_behalf_of": "Respondent No. 2",
+  "respondent_number": 2,
+  "deponent": {
+    "name": "Arvind Rajan",
+    "designation": "Deputy Metropolitan Commissioner",
+    "organisation": "Mumbai Metropolitan Region Development Authority",
+    "address": "Bandra East, Mumbai, Maharashtra",
+    "verification_verb": "solemnly affirm"
+  },
+  "reply_points": [
+    {
+      "title": "Filing of Affidavit in Reply",
+      "bullets": [
+        "The deponent has perused a copy of the Writ Petition filed by Sunrise Housing Private Limited.",
+        "The deponent is filing this Affidavit in Reply on behalf of Respondent No. 2, Mumbai Metropolitan Region Development Authority, to oppose the contentions raised in the Writ Petition and the reliefs sought by the Petitioner."
+      ]
+    },
+    {
+      "title": "General Denial",
+      "bullets": [
+        "Respondent No. 2 denies all statements, contentions and averments made in the Writ Petition except those specifically admitted in this Affidavit in Reply.",
+        "Nothing contained in the Writ Petition that has not been specifically dealt with or admitted is to be treated as an admission by Respondent No. 2."
+      ]
+    },
+    {
+      "title": "Preliminary Position",
+      "bullets": [
+        "The Writ Petition is misconceived and devoid of merits.",
+        "The actions challenged by the Petitioner were taken in accordance with the applicable redevelopment procedure and within the authority available to Respondent No. 2."
+      ]
+    },
+    {
+      "title": "Denial Regarding the Communication",
+      "bullets": [
+        "Respondent No. 2 denies that the impugned communication dated 15 July 2026 was issued without authority."
+      ]
+    },
+    {
+      "title": "Authority for the Communication",
+      "bullets": [
+        "The communication dated 15 July 2026 was issued pursuant to the applicable redevelopment procedure and after consideration of the relevant records."
+      ]
+    },
+    {
+      "title": "Document Relied Upon",
+      "bullets": [
+        "Respondent No. 2 relies upon the communication dated 15 July 2026.",
+        "A copy of that communication is to be annexed and marked as EXHIBIT-‘A’."
+      ]
+    }
+  ],
+  "prayer": [
+    "dismiss the present Writ Petition with costs",
+    "refuse any interim or ad-interim relief sought by the Petitioner",
+    "grant such other and further reliefs as this Hon'ble Court may deem fit and proper in the facts and circumstances of the case"
+  ],
+  "attestation": {
+    "place": "Mumbai",
+    "date": "5 September 2026",
+    "day_ordinal": "5th",
+    "month": "September",
+    "year": "2026"
+  },
+  "advocate": {
+    "firm": "Rajan & Associates",
+    "acting_for": "Respondent No. 2"
+  },
+  "exhibit": {
+    "mark": "EXHIBIT-‘A’",
+    "description": "communication dated 15 July 2026"
+  }
+}

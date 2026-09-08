@@ -1,0 +1,54 @@
+{
+  "document_type": "Affidavit in Reply",
+  "sections_present": {
+    "forum_heading": true,
+    "jurisdiction": true,
+    "case_number": true,
+    "cause_title": true,
+    "affidavit_title": true,
+    "deponent_clause": true,
+    "numbered_paragraphs": true,
+    "prayer": true,
+    "jurat": true,
+    "verification": true,
+    "advocate_block": true
+  },
+  "sections_in_order": [
+    "forum_heading",
+    "jurisdiction",
+    "case_number",
+    "cause_title",
+    "affidavit_title",
+    "deponent_clause",
+    "numbered_paragraphs",
+    "prayer",
+    "jurat",
+    "verification",
+    "advocate_block"
+  ],
+  "paragraph_count_in_reference": 5,
+  "verification_range_in_reference": [
+    1,
+    5
+  ],
+  "verb_family": "affirm",
+  "has_exhibit": true,
+  "has_advocate_block": true,
+  "prayer_lettered": true,
+  "sample_forbidden_names": [
+    "Arjun Mehta",
+    "Mehta & Kulkarni",
+    "Principal Secretary",
+    "Respondent No",
+    "Rohan Deshpande",
+    "The Petitioner"
+  ],
+  "rules": {
+    "prayer_lettered": true,
+    "body_numbered": true,
+    "one_paragraph_per_reply_point": true,
+    "verification_range_must_match_body": true,
+    "respondent_number_consistent": true,
+    "organisation_uses_officer_form": true
+  }
+}

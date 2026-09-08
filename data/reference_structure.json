@@ -1,0 +1,38 @@
+{
+  "document_type": "Affidavit in Reply",
+  "required_sections_in_order": [
+    "forum_heading",
+    "jurisdiction",
+    "case_number",
+    "cause_title",
+    "affidavit_title",
+    "deponent_clause",
+    "numbered_paragraphs",
+    "prayer",
+    "jurat",
+    "verification",
+    "advocate_block"
+  ],
+  "fixed_phrases": {
+    "versus": "VERSUS",
+    "prayer_heading": "PRAYER",
+    "verification_heading": "VERIFICATION",
+    "deponent_label": "DEPONENT",
+    "before_me": "Before Me"
+  },
+  "rules": {
+    "prayer_must_be_lettered": true,
+    "body_must_be_numbered": true,
+    "verification_range_must_match_body_count": true,
+    "respondent_number_must_be_consistent": true,
+    "organisation_deponent_must_use_designation_form": true,
+    "verb_agreement": {
+      "solemnly affirm": "Solemnly affirmed",
+      "swear and affirm": "Sworn"
+    }
+  },
+  "sample_entities_for_comparison_only": {
+    "court": "IN THE HIGH COURT OF JUDICATURE AT BOMBAY",
+    "note": "Sample is from an unrelated matter. Use it only for structure, not for case facts."
+  }
+}
