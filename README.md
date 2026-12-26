@@ -33,6 +33,8 @@ case_information_raw.txt
 ## Setup
 
 ```bash
+git clone https://github.com/roshanraundal15/brainwonders_assignment.git
+cd brainwonders_assignment
 python -m venv venv
 # Windows:
 venv\Scripts\activate
@@ -92,7 +94,7 @@ VALIDATION FAILED  Score: 82/100
 
 ---
 
-## Outputs (commit these)
+## Outputs
 
 | File | Purpose |
 |------|---------|
@@ -103,29 +105,10 @@ VALIDATION FAILED  Score: 82/100
 
 ---
 
-## Deployment (manual — TODO)
-
-Streamlit baseline works with no secrets:
-
-```bash
-streamlit run app.py
-```
-
-To publish (e.g. Streamlit Community Cloud):
-
-1. Push this repo to GitHub (include `outputs/`).
-2. Create app at https://share.streamlit.io pointing at `app.py`.
-3. Do **not** put API keys in the public README; use Streamlit secrets only if enabling LLM draft.
-4. Paste the real public URL into this README only after it exists.
-
-Video: see `VIDEO_SCRIPT.md`. Add the recording link here only after the file is uploaded.
-
----
-
 ## Tests
 
 ```bash
 pytest -q
 ```
 
-Covers clean pass (main + case_02), CLOSING presence, blanket-denial fixed phrase, wrong respondent, bad verification range, hallucination injection, missing CLOSING.
+12 tests. They cover clean pass (main + case_02), CLOSING presence, blanket-denial fixed phrase, wrong respondent, bad verification range, hallucination injection, missing CLOSING.
